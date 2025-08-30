@@ -1,0 +1,128 @@
+/* About page specific styles */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jolly+Lodger&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Playwrite+IE+Guides&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+body{
+  font-family: "Poppins", serif;
+}
+
+
+.cards{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+
+
+.about_card1{
+  width: 250px;
+  height: 200px;
+  border-radius: 5px;
+  border: 2px solid gray;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  transition: 0.8s;
+}
+
+.about_card1:hover{
+  background: rgb(248, 59, 97);
+  color: white;
+}
+
+.about_card1:hover > h1{
+  color: white;
+}
+
+.about_card1:hover > p{
+  color: white;
+}
+
+
+.about_card1 > h1{
+  font-size: x-large;
+  font-weight: 600;
+  color: rgb(57, 57, 57);
+}
+
+.about_card1 > p{
+  color: rgb(89, 89, 89);
+}
+
+
+
+.people{
+  display: flex;
+  width: 100%;
+  height: 25%;
+  align-items: center;
+  justify-content: center;
+  margin-top: 50px;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.person{
+  width: 280px;
+  height: auto;
+  border-radius: 5px;
+  border: 2px solid rgb(68, 67, 67);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.person > h1{
+  color: black;
+  font-weight: 600;
+  font-size: x-large;
+}
+
+.person > p{
+  font-size: small;
+}
+
+
+.personimg > img{
+  width: 100%;
+  height: 300px;
+}
+
+.socials{
+  display: flex;
+  gap: 5px;
+  padding: 10px 0;
+}
+
+
+.cardd{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+
+.about_card{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 260px;
+  height: 150px;
+  gap: 5px;
+  border: 2px solid gray;
+  border-radius: 5px;
+  transition: 0.5s;
+}
+
+.about_card:hover{
+  background-color: rgb(248, 59, 97);
+  color: white;
+}
